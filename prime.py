@@ -1,7 +1,3 @@
-# ...existing code...
-print("hello world!")
-# ...existing code...
-
 def is_prime(n: int) -> bool:
     """Return True if n is prime (simple trial division)."""
     if n < 2:
